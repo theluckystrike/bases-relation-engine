@@ -1,0 +1,23 @@
+{
+	"id": "bases-relation-engine",
+	"name": "Bases Relation Engine",
+	"version": "1.0.0",
+	"changes": [
+		"Join Markdown notes across folders and tags using outgoing, incoming, or bidirectional foreign-key links with live count, sum, avg, min, max, and join rollups.",
+		"Pro adds multi-hop foreign-key relation chains, conditional where filters and advanced aggregations (median, percent true, unique count), .base YAML formula view export, and saved relation schemas with frontmatter write-back."
+	],
+	"tip": "Run Open Bases relation and rollup workbench from the command palette to join notes by frontmatter foreign keys and compute live cross-table rollups.",
+	"thanks": "Hi, I am Michael, a solo developer in Poland. Bases Relation Engine is part of the NoteMods collection of focused local-first tools. Thank you for trying it in your vault.",
+	"related": [
+		{
+			"id": "vault-semantic-mcp",
+			"name": "Vault Semantic MCP",
+			"blurb": "Local BM25 and TF-IDF semantic search across Markdown notes and .base files."
+		},
+		{
+			"id": "typed-link-relations",
+			"name": "Typed Link Relations",
+			"blurb": "Inspect typed wikilink relationships across your vault."
+		}
+	]
+}
